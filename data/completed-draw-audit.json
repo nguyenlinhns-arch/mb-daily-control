@@ -1616,10 +1616,24 @@
       ],
       "status": "LOCKED_CROSSCHECKED_PUBLIC",
       "unique_code_count": 24
+    },
+    "2026-12-02": {
+      "code_count": 27,
+      "codes_sha256": "fd2d0f878579c33e04baf0fa50f505585f2baffa09ad3ed802f273138379d443",
+      "repeated_code_count": 1,
+      "source_count": 4,
+      "sources": [
+        "ketqua",
+        "minhngoc",
+        "xosodaiphat",
+        "xosothienphu"
+      ],
+      "status": "LOCKED_CROSSCHECKED_PUBLIC",
+      "unique_code_count": 26
     }
   },
-  "latest_completed_draw": "2026-12-01",
+  "latest_completed_draw": "2026-12-02",
   "policy": "POST_DRAW_ONLY_NO_PREDICTIONS_NO_STAKES_NO_FINANCIAL_PNL",
   "schema_version": "MB_COMPLETED_DRAW_AUDIT_V1",
-  "updated_at": "2026-12-02T16:47:52+07:00"
+  "updated_at": "2026-12-02T21:17:28+07:00"
 }

@@ -1,8 +1,8 @@
 {
   "schema_version": "PAGES_ARTIFACT_LIVE_READBACK_V1",
-  "checked_at_utc": "2026-12-16T23:19:11+00:00",
-  "pages_run_id": 49930143734,
-  "source_head_sha": "1f0b56a3ea9b5fca1b035866f80bd8f8426566cd",
+  "checked_at_utc": "2026-12-16T23:58:53+00:00",
+  "pages_run_id": 49936760399,
+  "source_head_sha": "72e7d3722094a45c28999544993cfc3c7facd0b8",
   "pages_conclusion": "failure",
   "verification_ok": false,
   "verification_rc": 1,

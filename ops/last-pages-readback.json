@@ -1,9 +1,9 @@
 {
   "schema_version": "PAGES_ARTIFACT_LIVE_READBACK_V1",
-  "checked_at_utc": "2026-12-30T23:41:29+00:00",
-  "pages_run_id": 52854791793,
+  "checked_at_utc": "2026-12-30T23:41:47+00:00",
+  "pages_run_id": 52862637306,
   "source_head_sha": "c54a8071ee4a9a06fc4bccafff1a3021adc9847a",
-  "pages_conclusion": "cancelled",
+  "pages_conclusion": "failure",
   "verification_ok": false,
   "verification_rc": 1,
   "artifact_id": 0,
